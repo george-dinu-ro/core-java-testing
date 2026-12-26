@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.company</groupId>
-    <artifactId>core-java-testing-demo</artifactId>
+    <artifactId>core-java-testing</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>
